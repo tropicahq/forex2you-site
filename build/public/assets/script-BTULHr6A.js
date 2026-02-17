@@ -1,0 +1,1 @@
+var t=(e=>(e.Ethereum="eip155:1",e.Usdt="eip155:1",e))(t||{});$(document).ready(async()=>{$(".select-coin").select2({placeholder:"Select coin",data:Object.keys(t).filter(e=>Number.isNaN(Number(e))).map(e=>({id:e,namespace:t[e],text:e}))})});
